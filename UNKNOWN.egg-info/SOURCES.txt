@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+UNKNOWN.egg-info/PKG-INFO
+UNKNOWN.egg-info/SOURCES.txt
+UNKNOWN.egg-info/dependency_links.txt
+UNKNOWN.egg-info/top_level.txt
+backend/scripts/index_documents.py
+backend/src/api/server.py
+backend/src/api/telemetry.py
+backend/src/graph/__init__.py
+backend/src/graph/nodes.py
+backend/src/graph/state.py
+backend/src/graph/workflow.py
+backend/src/services/__init__.py
+backend/src/services/video_indexer.py
